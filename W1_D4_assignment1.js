@@ -8,9 +8,9 @@ function getBrowserVersion(){
     {
         var browserVersion = "Edge";
     }
-    console.log(browserVersion);
+    console.log(browserVersion); //undefined
 }
-getBrowserVersion() //undefined
+getBrowserVersion() 
 
 var  browserVersion1 = "Chrome"
 
@@ -18,8 +18,9 @@ function getBrowserVersion1(){
     if(browserVersion1==="Chrome")
     {
         let browserVersion1 = "Edge";
+        console.log(browserVersion1);// Edge
     }
-    console.log(browserVersion1);
+    console.log(browserVersion1); // Chrome
 
 }
-getBrowserVersion1() // chrome
+getBrowserVersion1()
